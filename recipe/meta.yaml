@@ -3,7 +3,7 @@
 
 package:
   name: r-envipat
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ec945543f005a188d9fdfcbb48a9e66a2ec9fb9e0a432e3ceea2218266860482
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
